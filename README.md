@@ -19,8 +19,8 @@ Install it, open it, and sign in. Then click the **Code** tab at the top.
 **3. Paste these two lines** into the chat box, one at a time, pressing Enter after each:
 
 ```
-/plugin marketplace add thesignaturecreator/tsc-toolkit
-/plugin install unfair-advantage@tsc-toolkit
+/plugin marketplace add thesignaturecreator/signature-creator
+/plugin install unfair-advantage@signature-creator
 ```
 
 **4. Type `build my profile`** and press Enter. You're in.
@@ -55,7 +55,7 @@ The more detail you give, the better the output.
 
 ## Updating
 
-When new versions ship, type `/plugin marketplace update tsc-toolkit`, or just ask Claude to update your TSC toolkit.
+When new versions ship, type `/plugin marketplace update signature-creator`, or just ask Claude to update your TSC toolkit.
 
 ---
 
