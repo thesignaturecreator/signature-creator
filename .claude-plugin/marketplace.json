@@ -1,0 +1,17 @@
+{
+  "name": "tsc-toolkit",
+  "owner": {
+    "name": "The Signature Creator",
+    "email": "jason@jtvisuals.com"
+  },
+  "description": "AI skills for real estate media creators, by The Signature Creator.",
+  "plugins": [
+    {
+      "name": "unfair-advantage",
+      "source": "./plugins/unfair-advantage",
+      "description": "The complete AI business partner for RE media creators: video scripts, pricing, retainers, brokerage pitches, social growth, and sourced data — eight skills that activate automatically when you describe what you're working on.",
+      "author": { "name": "The Signature Creator" },
+      "homepage": "https://thesignaturecreator.com"
+    }
+  ]
+}
